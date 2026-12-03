@@ -1,0 +1,2007 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wild World Revision (Lessons 81–84)</title>
+<link rel="icon" type="image/png" href="favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+            display: ['Nunito', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            cream: '#FAF8F5',
+            sage: {
+              soft: '#EEF5EE',
+              light: '#D7E7D7',
+              dark: '#3D6B4B',
+            },
+            lavender: {
+              soft: '#F4F1FA',
+              light: '#E4DCF4',
+              dark: '#5E4B73',
+            },
+            slateink: '#2D3748',
+          },
+          borderRadius: {
+            'xl2': '16px',
+            'xl3': '20px',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #FAF8F5;
+      color: #2D3748;
+      font-family: 'Inter', system-ui, sans-serif;
+    }
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Nunito', system-ui, sans-serif;
+    }
+    .page-section {
+      display: none;
+      animation: fadeIn 0.25s ease-out;
+    }
+    .page-section.active {
+      display: block;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Reading highlights */
+    .hl-adv, .hl-art {
+      border-radius: 5px;
+      transition: background-color 0.2s, color 0.2s, padding 0.2s;
+    }
+    .clues-on .hl-adv {
+      background-color: #D7E7D7;
+      color: #2B5036;
+      padding: 1px 5px;
+      font-weight: 600;
+    }
+    .clues-on .hl-art {
+      background-color: #E4DCF4;
+      color: #4A3860;
+      padding: 1px 5px;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- STICKY HEADER -->
+  <header class="sticky top-0 z-40 bg-cream/95 backdrop-blur border-b border-stone-200 shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 py-3">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 class="text-lg sm:text-xl font-extrabold text-slateink tracking-tight">Wild World Revision (Lessons 81–84)</h1>
+          <p class="text-xs text-stone-500 font-medium">A1–A2 Interactive English Revision</p>
+        </div>
+        <div class="bg-white border border-stone-200 rounded-xl px-4 py-1.5 shadow-sm text-sm font-bold text-slateink">
+          Score: <span id="score-current" class="text-sage-dark">0</span> / <span id="score-total">154</span>
+        </div>
+      </div>
+
+      <!-- 5 PAGE TABS -->
+      <nav class="mt-3 flex items-center gap-2 overflow-x-auto pb-1" aria-label="Lesson sections">
+        <button onclick="switchPage(1)" id="tab-1" class="nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
+          1. Vocabulary Check
+        </button>
+        <button onclick="switchPage(2)" id="tab-2" class="nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
+          2. Vocabulary Practice
+        </button>
+        <button onclick="switchPage(3)" id="tab-3" class="nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
+          3. Grammar Lab
+        </button>
+        <button onclick="switchPage(4)" id="tab-4" class="nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
+          4. Reading &amp; Tasks
+        </button>
+        <button onclick="switchPage(5)" id="tab-5" class="nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition">
+          5. Speaking &amp; Wrap-up
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-5xl w-full mx-auto px-4 py-6 sm:py-8">
+
+    <!-- ========================================================== -->
+    <!-- PAGE 1: VOCABULARY CHECK (5 EXERCISES)                     -->
+    <!-- ========================================================== -->
+    <section id="page-1" class="page-section active space-y-6">
+      <div class="bg-sage-soft border border-sage-light rounded-xl3 p-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-sage-dark">Page 1 of 5</span>
+        <h2 class="text-2xl font-extrabold text-slateink mt-1">Vocabulary Check</h2>
+        <p class="text-sm text-stone-600 mt-1">Test your memory of animals and habitats from Lessons 81 and 84 across 5 exercises.</p>
+      </div>
+
+      <!-- Ex 1.1: Unscramble the Words -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 1.1: Unscramble the Words</h3>
+            <p class="text-xs text-stone-500">Put the letters in the correct order to spell each animal or habitat.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx1_1()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx1_1()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex1-1-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        <div id="ex1-1-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 1.2: Habitat Definitions Match -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 1.2: Habitat Definitions Match</h3>
+            <p class="text-xs text-stone-500">Choose the correct habitat word for each definition.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx1_2()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx1_2()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex1-2-list" class="space-y-2.5"></div>
+        <div id="ex1-2-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 1.3: Odd One Out -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 1.3: Odd One Out</h3>
+            <p class="text-xs text-stone-500">Click the one word in each row that does not belong to the group.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx1_3()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx1_3()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex1-3-list" class="space-y-3"></div>
+        <div id="ex1-3-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 1.4: Spelling Check -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 1.4: Spelling Check</h3>
+            <p class="text-xs text-stone-500">Select the correctly spelled word in each pair.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx1_4()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx1_4()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex1-4-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        <div id="ex1-4-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 1.5: Missing Letters -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 1.5: Missing Letters</h3>
+            <p class="text-xs text-stone-500">Read the pattern and clue, then type the complete word.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx1_5()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx1_5()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex1-5-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        <div id="ex1-5-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <div class="flex justify-end pt-2">
+        <button onclick="switchPage(2)" class="px-6 py-2.5 rounded-xl bg-slateink text-white text-sm font-bold hover:opacity-90 transition">
+          Next Page: Vocabulary Practice -&gt;
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- PAGE 2: VOCABULARY PRACTICE (5 EXERCISES)                  -->
+    <!-- ========================================================== -->
+    <section id="page-2" class="page-section space-y-6">
+      <div class="bg-lavender-soft border border-lavender-light rounded-xl3 p-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-lavender-dark">Page 2 of 5</span>
+        <h2 class="text-2xl font-extrabold text-slateink mt-1">Vocabulary Practice</h2>
+        <p class="text-sm text-stone-600 mt-1">Use animal and habitat vocabulary in context through sorting, actions, alphabetical order, and riddles.</p>
+      </div>
+
+      <!-- Ex 2.1: Land, Water, or Both? -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 2.1: Land, Water, or Both?</h3>
+            <p class="text-xs text-stone-500">Choose whether each animal lives on Land, in Water, or Both.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx2_1()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx2_1()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex2-1-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3"></div>
+        <div id="ex2-1-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 2.2: Where Do They Live? -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 2.2: Where Do They Live?</h3>
+            <p class="text-xs text-stone-500">Complete each sentence with the correct habitat.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx2_2()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx2_2()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex2-2-list" class="space-y-2.5"></div>
+        <div id="ex2-2-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 2.3: Animal Actions -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 2.3: Animal Actions</h3>
+            <p class="text-xs text-stone-500">Pick the correct action verb for each animal.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx2_3()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx2_3()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex2-3-list" class="space-y-2.5"></div>
+        <div id="ex2-3-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 2.4: Alphabetical Order -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 2.4: Alphabetical Order</h3>
+            <p class="text-xs text-stone-500">Click the 8 animals in strict A-to-Z alphabetical order. Click a placed word to undo.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx2_4()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx2_4()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex2-4-target" class="min-h-[52px] p-3 rounded-xl bg-cream border border-dashed border-stone-300 flex flex-wrap gap-2 mb-3"></div>
+        <div id="ex2-4-bank" class="flex flex-wrap gap-2"></div>
+        <div id="ex2-4-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 2.5: Guess the Animal Riddles -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 2.5: Guess the Animal Riddles</h3>
+            <p class="text-xs text-stone-500">Read each riddle carefully and type the animal name.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx2_5()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx2_5()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex2-5-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        <div id="ex2-5-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <div class="flex justify-between pt-2">
+        <button onclick="switchPage(1)" class="px-5 py-2.5 rounded-xl bg-white border border-stone-200 text-slateink text-sm font-bold hover:bg-stone-50 transition">
+          &lt;- Previous Page
+        </button>
+        <button onclick="switchPage(3)" class="px-6 py-2.5 rounded-xl bg-slateink text-white text-sm font-bold hover:opacity-90 transition">
+          Next Page: Grammar Lab -&gt;
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- PAGE 3: GRAMMAR LAB (RULES + 6 EXERCISES)                  -->
+    <!-- ========================================================== -->
+    <section id="page-3" class="page-section space-y-6">
+      <div class="bg-sage-soft border border-sage-light rounded-xl3 p-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-sage-dark">Page 3 of 5</span>
+        <h2 class="text-2xl font-extrabold text-slateink mt-1">Grammar Lab</h2>
+        <p class="text-sm text-stone-600 mt-1">Review Adverbs of Frequency, Present Simple &amp; Wh-Questions, and Articles, then complete 6 exercises.</p>
+      </div>
+
+      <!-- GRAMMAR REFERENCE CARDS (Collapsible/Tabbed) -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 shadow-sm">
+        <div class="flex flex-wrap gap-2 mb-4 border-b border-stone-100 pb-3">
+          <button onclick="switchGrammarRef(1)" id="gref-btn-1" class="gref-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">1. Adverbs of Frequency</button>
+          <button onclick="switchGrammarRef(2)" id="gref-btn-2" class="gref-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">2. Present Simple &amp; Wh-Questions</button>
+          <button onclick="switchGrammarRef(3)" id="gref-btn-3" class="gref-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition">3. Articles (a / an / the / —)</button>
+        </div>
+
+        <!-- Ref 1 -->
+        <div id="gref-1" class="gref-panel space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-slateink">Adverbs of Frequency &amp; Placement</h3>
+            <button onclick="toggleUA('ua-1')" class="px-3 py-1 rounded-lg bg-lavender-soft border border-lavender-light text-lavender-dark text-xs font-bold hover:bg-lavender-light transition">UA Hint</button>
+          </div>
+          <div id="ua-1" class="hidden p-3 rounded-xl bg-lavender-soft text-xs sm:text-sm text-slateink border border-lavender-light">
+            <strong>Підказка:</strong> Прислівники частотності (always, usually, often, sometimes, rarely, hardly ever, never) ставимо <strong>перед основним дієсловом</strong> (I always eat), але <strong>після дієслова to be</strong> (She is usually happy) і <strong>після модального дієслова</strong> (Camels can always walk).
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200">
+              <p class="font-bold text-sage-dark mb-1">Scale:</p>
+              <p class="text-xs text-stone-700 leading-relaxed">
+                <strong>always</strong> (100%) | <strong>usually</strong> (95%) | <strong>often</strong> (75%) | <strong>sometimes</strong> (50%) | <strong>rarely</strong> (25%) | <strong>hardly ever</strong> (5%) | <strong>never</strong> (0%)
+              </p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200">
+              <p class="font-bold text-sage-dark mb-1">Word Order Rules:</p>
+              <p class="text-xs text-stone-700">1. Subject + <strong>Adverb</strong> + Main Verb (Lions <strong>always</strong> eat meat.)</p>
+              <p class="text-xs text-stone-700 mt-1">2. Subject + am/is/are + <strong>Adverb</strong> (Alex is <strong>usually</strong> happy.)</p>
+              <p class="text-xs text-stone-700 mt-1">3. Subject + can/should + <strong>Adverb</strong> + Verb (She can <strong>always</strong> help.)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ref 2 -->
+        <div id="gref-2" class="gref-panel hidden space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-slateink">Present Simple &amp; Wh-Questions</h3>
+            <button onclick="toggleUA('ua-2')" class="px-3 py-1 rounded-lg bg-lavender-soft border border-lavender-light text-lavender-dark text-xs font-bold hover:bg-lavender-light transition">UA Hint</button>
+          </div>
+          <div id="ua-2" class="hidden p-3 rounded-xl bg-lavender-soft text-xs sm:text-sm text-slateink border border-lavender-light">
+            <strong>Підказка:</strong> З <strong>he / she / it</strong> додаємо <strong>-s/-es</strong> у ствердженні (A lion eats). У запереченні та питаннях використовуємо <strong>does / doesn't + чисте дієслово без -s</strong> (Does a lion eat?). Питання: <strong>Wh-word + do/does + підмет + V1?</strong>
+          </div>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-sm">
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200 text-xs text-stone-700 space-y-1">
+              <p class="font-bold text-sage-dark">Present Simple Forms:</p>
+              <p>I / You / We / They + <strong>verb</strong> / <strong>don't + verb</strong></p>
+              <p>He / She / It + <strong>verb-s</strong> / <strong>doesn't + verb</strong></p>
+              <p>Questions: <strong>Do / Does</strong> + Subject + <strong>base verb</strong>?</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200 text-xs text-stone-700 space-y-1">
+              <p class="font-bold text-sage-dark">Wh-Question Words:</p>
+              <p><strong>What</strong> (thing) | <strong>Where</strong> (place) | <strong>When</strong> (time) | <strong>Which</strong> (choice)</p>
+              <p><strong>Why</strong> (reason) | <strong>Who</strong> (person) | <strong>How</strong> (way/method)</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ref 3 -->
+        <div id="gref-3" class="gref-panel hidden space-y-3">
+          <div class="flex items-center justify-between gap-2">
+            <h3 class="font-bold text-slateink">Articles: a / an / the / zero (—)</h3>
+            <button onclick="toggleUA('ua-3')" class="px-3 py-1 rounded-lg bg-lavender-soft border border-lavender-light text-lavender-dark text-xs font-bold hover:bg-lavender-light transition">UA Hint</button>
+          </div>
+          <div id="ua-3" class="hidden p-3 rounded-xl bg-lavender-soft text-xs sm:text-sm text-slateink border border-lavender-light">
+            <strong>Підказка:</strong> <strong>a</strong> — один будь-який предмет перед приголосним звуком (a giraffe). <strong>an</strong> — перед голосним звуком (an owl, an ostrich). <strong>the</strong> — конкретний або унікальний предмет (the sun, the book on your desk). <strong>Zero (—)</strong> — множина у загальному значенні (Cats like milk).
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 text-xs text-stone-700">
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200">
+              <p class="font-bold text-sage-dark mb-1">a / an (Indefinite)</p>
+              <p>Any one singular noun. <strong>a</strong> + consonant sound (a pouch); <strong>an</strong> + vowel sound (an owl).</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200">
+              <p class="font-bold text-sage-dark mb-1">the (Definite)</p>
+              <p>A specific thing or something unique (the sun, the book on your desk).</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-cream border border-stone-200">
+              <p class="font-bold text-sage-dark mb-1">— (Zero Article)</p>
+              <p>Plural nouns when speaking in general (Cats like milk. Snakes have no legs.).</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Ex 3.1: Frequency Scale Match -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 3.1: Frequency Scale Match</h3>
+            <p class="text-xs text-stone-500">Match each percentage to the correct adverb of frequency.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx3_1()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx3_1()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex3-1-list" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3"></div>
+        <div id="ex3-1-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 3.2: Word Order — Place the Adverb -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 3.2: Word Order — Place the Adverb</h3>
+            <p class="text-xs text-stone-500">Click the word chips in order to build each sentence. Click a placed word to remove it.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx3_2()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx3_2()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex3-2-list" class="space-y-3"></div>
+        <div id="ex3-2-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 3.3: Present Simple — Choose the Correct Form -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 3.3: Present Simple — Choose the Correct Form</h3>
+            <p class="text-xs text-stone-500">Click the correct verb or auxiliary form in each sentence.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx3_3()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx3_3()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex3-3-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        <div id="ex3-3-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 3.4: Wh-Questions Complete -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 3.4: Wh-Questions Complete</h3>
+            <p class="text-xs text-stone-500">Choose the right question word based on the answer.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx3_4()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx3_4()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex3-4-list" class="space-y-2.5"></div>
+        <div id="ex3-4-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 3.5: Articles -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 3.5: Articles (a, an, the, or —)</h3>
+            <p class="text-xs text-stone-500">Select the correct article for each sentence (use "—" for zero article).</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx3_5()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx3_5()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex3-5-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+        <div id="ex3-5-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 3.6: Spot and Fix the Mistake -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 3.6: Spot and Fix the Mistake</h3>
+            <p class="text-xs text-stone-500">Each sentence has one grammar error. Choose the correct version.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx3_6()" class="px-4 py-1.5 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx3_6()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex3-6-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        <div id="ex3-6-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <div class="flex justify-between pt-2">
+        <button onclick="switchPage(2)" class="px-5 py-2.5 rounded-xl bg-white border border-stone-200 text-slateink text-sm font-bold hover:bg-stone-50 transition">
+          &lt;- Previous Page
+        </button>
+        <button onclick="switchPage(4)" class="px-6 py-2.5 rounded-xl bg-slateink text-white text-sm font-bold hover:opacity-90 transition">
+          Next Page: Reading &amp; Tasks -&gt;
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- PAGE 4: READING & TASKS (TEXT + 5 EXERCISES)               -->
+    <!-- ========================================================== -->
+    <section id="page-4" class="page-section space-y-6">
+      <div class="bg-lavender-soft border border-lavender-light rounded-xl3 p-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-lavender-dark">Page 4 of 5</span>
+        <h2 class="text-2xl font-extrabold text-slateink mt-1">Reading &amp; Tasks</h2>
+        <p class="text-sm text-stone-600 mt-1">Read the passage carefully and complete all 5 comprehension and language tasks.</p>
+      </div>
+
+      <!-- READING PASSAGE -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-7 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4 pb-3 border-b border-stone-100">
+          <div>
+            <h3 class="text-xl font-extrabold text-slateink">Wild Notes: Amazing Animals Around the World</h3>
+            <p class="text-xs text-stone-500">Read all three paragraphs before answering the questions below.</p>
+          </div>
+          <button id="clues-btn" onclick="toggleReadingClues()" class="px-3.5 py-1.5 rounded-xl bg-sage-soft border border-sage-light text-sage-dark text-xs font-bold hover:bg-sage-light transition">
+            Highlight Grammar Clues
+          </button>
+        </div>
+        <div id="reading-passage" class="space-y-4 text-sm sm:text-base leading-relaxed text-stone-700">
+          <p>
+            <strong>Paragraph 1:</strong> Flavio lives in Brazil. He hasn't got <span class="hl-art">a</span> pet, but <span class="hl-art">an</span> armadillo named Maddy lives in his garden. She is small and brown with <span class="hl-art">a</span> hard shell. Armadillos <span class="hl-adv">usually</span> sleep for sixteen hours <span class="hl-art">a</span> day under <span class="hl-art">the</span> ground. Maddy <span class="hl-adv">rarely</span> goes out in <span class="hl-art">the</span> hot sun. She <span class="hl-adv">always</span> eats in <span class="hl-art">the</span> early morning and evening. She loves insects like spiders and <span class="hl-adv">sometimes</span> eats fruit. She <span class="hl-adv">often</span> digs in <span class="hl-art">the</span> garden and <span class="hl-adv">sometimes</span> swims in <span class="hl-art">the</span> river for up to six minutes. When she sees <span class="hl-art">a</span> dog, she curls up in <span class="hl-art">a</span> small ball.
+          </p>
+          <p>
+            <strong>Paragraph 2:</strong> Around <span class="hl-art">the</span> world, animals live in very different habitats. In <span class="hl-art">the</span> dry desert, camels store fat in their humps to survive without water, while coyotes and ostriches run across <span class="hl-art">the</span> sand. In cool forests, moose walk quietly between tall trees, and owls hunt at night.
+          </p>
+          <p>
+            <strong>Paragraph 3:</strong> Near rivers and swamps, crocodiles wait in <span class="hl-art">the</span> water with powerful jaws and cool down by opening their mouths wide. High in <span class="hl-art">the</span> mountains, goats show impressive climbing skills. Meanwhile, bats are <span class="hl-art">the</span> only mammals that can truly fly, and they <span class="hl-adv">usually</span> rest in dark caves during <span class="hl-art">the</span> day.
+          </p>
+        </div>
+        <div id="clues-legend" class="hidden mt-4 pt-3 border-t border-stone-100 flex flex-wrap gap-3 text-xs font-bold">
+          <span class="px-2.5 py-1 rounded-lg bg-sage-light text-sage-dark">Sage = Adverbs of Frequency</span>
+          <span class="px-2.5 py-1 rounded-lg bg-lavender-light text-lavender-dark">Lavender = Articles (a / an / the)</span>
+        </div>
+      </div>
+
+      <!-- Ex 4.1: True or False -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 4.1: True or False</h3>
+            <p class="text-xs text-stone-500">Choose True or False for each statement, then check your answers.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx4_1()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx4_1()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex4-1-list" class="space-y-2.5"></div>
+        <div id="ex4-1-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 4.2: Reading Comprehension -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 4.2: Reading Comprehension</h3>
+            <p class="text-xs text-stone-500">Select the best answer for each question based on the text.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx4_2()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx4_2()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex4-2-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        <div id="ex4-2-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 4.3: Cloze Text — Monkey Life -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 4.3: Cloze Text — Monkey Life</h3>
+            <p class="text-xs text-stone-500">Complete the short text about rhesus monkeys using words from the word bank: <strong>jungles, always, never, jump, fruit, trees</strong>.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx4_3()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx4_3()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex4-3-body" class="p-4 rounded-xl bg-cream border border-stone-200 text-sm sm:text-base leading-loose text-stone-700"></div>
+        <div id="ex4-3-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 4.4: Match the Animal to the Fact -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 4.4: Match the Animal to the Fact</h3>
+            <p class="text-xs text-stone-500">Choose the correct animal for each fact from Lesson 84.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx4_4()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx4_4()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex4-4-list" class="space-y-2.5"></div>
+        <div id="ex4-4-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <!-- Ex 4.5: Grammar Detective in the Text -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Exercise 4.5: Grammar Detective in the Text</h3>
+            <p class="text-xs text-stone-500">Look back at "Wild Notes" and answer these 4 grammar questions.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="checkEx4_5()" class="px-4 py-1.5 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">Check Answers</button>
+            <button onclick="resetEx4_5()" class="px-3.5 py-1.5 rounded-xl bg-stone-100 text-stone-600 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">Reset</button>
+          </div>
+        </div>
+        <div id="ex4-5-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        <div id="ex4-5-fb" class="mt-3 text-sm font-bold hidden"></div>
+      </div>
+
+      <div class="flex justify-between pt-2">
+        <button onclick="switchPage(3)" class="px-5 py-2.5 rounded-xl bg-white border border-stone-200 text-slateink text-sm font-bold hover:bg-stone-50 transition">
+          &lt;- Previous Page
+        </button>
+        <button onclick="switchPage(5)" class="px-6 py-2.5 rounded-xl bg-slateink text-white text-sm font-bold hover:opacity-90 transition">
+          Next Page: Speaking &amp; Wrap-up -&gt;
+        </button>
+      </div>
+    </section>
+
+    <!-- ========================================================== -->
+    <!-- PAGE 5: SPEAKING & WRAP-UP (4 INTERACTIVE TASKS)           -->
+    <!-- ========================================================== -->
+    <section id="page-5" class="page-section space-y-6">
+      <div class="bg-sage-soft border border-sage-light rounded-xl3 p-5">
+        <span class="text-xs font-bold uppercase tracking-wider text-sage-dark">Page 5 of 5</span>
+        <h2 class="text-2xl font-extrabold text-slateink mt-1">Speaking &amp; Wrap-up</h2>
+        <p class="text-sm text-stone-600 mt-1">Practice speaking in full sentences using everything you revised today.</p>
+      </div>
+
+      <!-- Task 5.1: Compare & Contrast Sentence Builder -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <h3 class="text-lg font-bold text-slateink mb-1">Task 5.1: Compare &amp; Contrast Sentence Builder</h3>
+        <p class="text-xs text-stone-500 mb-4">Switch between the two pairs, click phrase helpers if needed, and speak or type your comparison.</p>
+        <div class="flex gap-2 mb-4">
+          <button onclick="selectCompareTab(0)" id="cmp-tab-0" class="cmp-tab px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition">Desert vs. Forest</button>
+          <button onclick="selectCompareTab(1)" id="cmp-tab-1" class="cmp-tab px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition">Armadillo vs. Frog</button>
+        </div>
+        <div id="cmp-content" class="space-y-3"></div>
+      </div>
+
+      <!-- Task 5.2: Where Do They Live? Randomizer -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Task 5.2: Where Do They Live?</h3>
+            <p class="text-xs text-stone-500">Cycle through 10 animals and complete the speaking frame out loud.</p>
+          </div>
+          <button onclick="nextWhereAnimal()" class="px-4 py-2 rounded-xl bg-sage-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">
+            Next Animal
+          </button>
+        </div>
+        <div class="p-5 rounded-xl bg-cream border border-stone-200 text-center">
+          <div class="text-xs font-bold uppercase text-stone-400 mb-1">Animal <span id="where-idx">1</span> of 10</div>
+          <div id="where-animal" class="text-2xl font-display font-extrabold text-slateink capitalize mb-3">bat</div>
+          <p class="text-sm sm:text-base font-medium text-stone-700 bg-white inline-block px-4 py-2.5 rounded-xl border border-stone-200">
+            "I think <strong id="where-animal-inline" class="text-sage-dark">bats</strong> usually live in <strong>...</strong>, but sometimes they live in <strong>...</strong>"
+          </p>
+        </div>
+      </div>
+
+      <!-- Task 5.3: Mystery Animal — Describe Without Naming -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4">
+          <div>
+            <h3 class="text-lg font-bold text-slateink">Task 5.3: Mystery Animal — Describe Without Naming</h3>
+            <p class="text-xs text-stone-500">Draw a card and describe the animal using the 4 prompts. Use "Hide/Reveal Name" to play a guessing game.</p>
+          </div>
+          <div class="flex gap-2">
+            <button onclick="drawMysteryCard()" class="px-4 py-2 rounded-xl bg-lavender-dark text-white text-xs sm:text-sm font-bold hover:opacity-90 transition">
+              Draw Mystery Card
+            </button>
+            <button onclick="toggleMysteryName()" id="mystery-toggle-btn" class="px-3.5 py-2 rounded-xl bg-stone-100 text-stone-700 text-xs sm:text-sm font-bold hover:bg-stone-200 transition">
+              Hide Name
+            </button>
+          </div>
+        </div>
+        <div class="p-5 rounded-xl bg-lavender-soft/60 border border-lavender-light">
+          <div class="text-center mb-4">
+            <span class="text-xs font-bold uppercase text-lavender-dark">Target Animal</span>
+            <div id="mystery-word" class="text-2xl font-display font-extrabold text-slateink capitalize mt-1">Click "Draw Mystery Card"</div>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 text-sm">
+            <div class="p-3.5 rounded-xl bg-white border border-lavender-light">
+              <div class="text-xs font-bold uppercase text-lavender-dark">1. Habitat</div>
+              <p class="text-stone-600 mt-1">Where does it usually live?</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-lavender-light">
+              <div class="text-xs font-bold uppercase text-lavender-dark">2. Appearance</div>
+              <p class="text-stone-600 mt-1">What size and color is it? What has it got?</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-lavender-light">
+              <div class="text-xs font-bold uppercase text-lavender-dark">3. Actions / Abilities</div>
+              <p class="text-stone-600 mt-1">What can it do? (fly, swim, dig, climb, slither...)</p>
+            </div>
+            <div class="p-3.5 rounded-xl bg-white border border-lavender-light">
+              <div class="text-xs font-bold uppercase text-lavender-dark">4. Adverbs of Frequency Fact</div>
+              <p class="text-stone-600 mt-1">Say one sentence using always, usually, often, rarely, or never.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Task 5.4: Final Discussion & Lesson Summary -->
+      <div class="bg-white rounded-xl3 border border-stone-200 p-5 sm:p-6 shadow-sm">
+        <h3 class="text-lg font-bold text-slateink mb-1">Task 5.4: Final Discussion &amp; Lesson Summary</h3>
+        <p class="text-xs text-stone-500 mb-4">Discuss these 5 questions with your teacher, then view your final revision score.</p>
+        <ol class="list-decimal list-inside space-y-2 text-sm text-stone-700 bg-cream p-4 rounded-xl border border-stone-200 mb-5">
+          <li>Which animal fact from Lessons 81–84 surprised you the most?</li>
+          <li>Would you like to have an unusual pet like an armadillo or a hedgehog? Why or why not?</li>
+          <li>What wild animals live near your house or in your neighborhood?</li>
+          <li>If you could be any wild animal for one day, which animal would you choose and what would you do?</li>
+          <li>If we could talk to animals, what question would you ask them?</li>
+        </ol>
+
+        <div class="text-center">
+          <button onclick="showSummaryBanner()" class="px-6 py-3 rounded-xl bg-sage-dark text-white text-sm sm:text-base font-bold shadow-sm hover:opacity-90 transition">
+            Finish Revision &amp; View Score
+          </button>
+        </div>
+
+        <!-- Score Summary Banner -->
+        <div id="summary-banner" class="hidden mt-6 p-6 rounded-xl2 bg-sage-soft border-2 border-sage-dark/40 text-center">
+          <span class="text-xs font-bold uppercase tracking-wider text-sage-dark">Revision Complete</span>
+          <h4 class="text-2xl font-display font-extrabold text-slateink mt-1">Well Done!</h4>
+          <p class="text-sm text-stone-600 mt-1">Here is your score breakdown across Pages 1 to 4:</p>
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-4">
+            <div class="bg-white p-3 rounded-xl border border-stone-200">
+              <div class="text-xs font-bold text-stone-500">Page 1: Vocab Check</div>
+              <div id="sum-p1" class="text-lg font-extrabold text-sage-dark mt-0.5">0 / 41</div>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-stone-200">
+              <div class="text-xs font-bold text-stone-500">Page 2: Vocab Practice</div>
+              <div id="sum-p2" class="text-lg font-extrabold text-lavender-dark mt-0.5">0 / 42</div>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-stone-200">
+              <div class="text-xs font-bold text-stone-500">Page 3: Grammar Lab</div>
+              <div id="sum-p3" class="text-lg font-extrabold text-sage-dark mt-0.5">0 / 44</div>
+            </div>
+            <div class="bg-white p-3 rounded-xl border border-stone-200">
+              <div class="text-xs font-bold text-stone-500">Page 4: Reading</div>
+              <div id="sum-p4" class="text-lg font-extrabold text-lavender-dark mt-0.5">0 / 27</div>
+            </div>
+          </div>
+          <div class="mt-4 inline-block bg-white px-6 py-2.5 rounded-xl border border-sage-light font-extrabold text-slateink">
+            Total Score: <span id="sum-total" class="text-sage-dark">0</span> / 154 (<span id="sum-pct">0</span>%)
+          </div>
+        </div>
+      </div>
+
+      <div class="flex justify-start pt-2">
+        <button onclick="switchPage(4)" class="px-5 py-2.5 rounded-xl bg-white border border-stone-200 text-slateink text-sm font-bold hover:bg-stone-50 transition">
+          &lt;- Previous Page
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="text-center py-4 text-xs text-stone-400 font-medium">
+    Wild World Revision (Lessons 81–84) — Interactive A1–A2 Lesson
+  </footer>
+
+  <!-- ========================================================== -->
+  <!-- JAVASCRIPT                                                 -->
+  <!-- ========================================================== -->
+  <script>
+    // ==========================================
+    // SCORE TRACKING & NAVIGATION
+    // ==========================================
+    const scores = {
+      p1: { e1: 0, e2: 0, e3: 0, e4: 0, e5: 0 }, // max 41
+      p2: { e1: 0, e2: 0, e3: 0, e4: 0, e5: 0 }, // max 42
+      p3: { e1: 0, e2: 0, e3: 0, e4: 0, e5: 0, e6: 0 }, // max 44
+      p4: { e1: 0, e2: 0, e3: 0, e4: 0, e5: 0 }, // max 27
+    };
+
+    function updateScore(pageKey, exKey, val) {
+      scores[pageKey][exKey] = val;
+      const total =
+        Object.values(scores.p1).reduce((a, b) => a + b, 0) +
+        Object.values(scores.p2).reduce((a, b) => a + b, 0) +
+        Object.values(scores.p3).reduce((a, b) => a + b, 0) +
+        Object.values(scores.p4).reduce((a, b) => a + b, 0);
+      document.getElementById('score-current').textContent = total;
+    }
+
+    function switchPage(num) {
+      document.querySelectorAll('.page-section').forEach(s => s.classList.remove('active'));
+      document.getElementById(`page-${num}`).classList.add('active');
+      for (let i = 1; i <= 5; i++) {
+        const tab = document.getElementById(`tab-${i}`);
+        if (i === num) {
+          tab.className = 'nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-slateink text-white border-slateink shadow-sm';
+        } else {
+          tab.className = 'nav-tab flex-shrink-0 px-3.5 py-2 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-stone-600 border-stone-200 hover:bg-stone-50';
+        }
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function setFeedback(elId, correct, total) {
+      const fb = document.getElementById(elId);
+      fb.classList.remove('hidden');
+      if (correct === total) {
+        fb.className = 'mt-3 text-sm font-bold text-emerald-700';
+        fb.textContent = `Score: ${correct} / ${total} — Excellent work!`;
+      } else {
+        fb.className = 'mt-3 text-sm font-bold text-rose-700';
+        fb.textContent = `Score: ${correct} / ${total} — Review the red items and try again.`;
+      }
+    }
+
+    // ==========================================
+    // PAGE 1: VOCABULARY CHECK
+    // ==========================================
+    // 1.1 Unscramble
+    const ex1_1Data = [
+      { scrambled: 'r-a-m-d-a-i-l-l-o', answer: 'armadillo' },
+      { scrambled: 'g-e-h-d-e-h-o-g', answer: 'hedgehog' },
+      { scrambled: 'r-q-u-i-s-r-e-l', answer: 'squirrel' },
+      { scrambled: 'h-e-c-e-t-a-h', answer: 'cheetah' },
+      { scrambled: 'p-o-t-o-c-u-s', answer: 'octopus' },
+      { scrambled: 'y-o-c-o-t-e', answer: 'coyote' },
+      { scrambled: 't-o-s-r-i-c-h', answer: 'ostrich' },
+      { scrambled: 'd-e-r-e-i-n-e-r', answer: 'reindeer' },
+      { scrambled: 'w-a-s-m-p', answer: 'swamp' },
+      { scrambled: 'n-o-u-m-t-a-i-n', answer: 'mountain' },
+    ];
+    function renderEx1_1() {
+      document.getElementById('ex1-1-list').innerHTML = ex1_1Data.map((item, i) => `
+        <div id="e11-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex items-center justify-between gap-2">
+          <span class="text-xs sm:text-sm font-bold text-slateink tracking-wide">${i + 1}. ${item.scrambled}</span>
+          <input id="e11-in-${i}" type="text" placeholder="Type word" class="w-32 sm:w-36 px-2.5 py-1 rounded-lg border border-stone-300 bg-white text-sm font-semibold text-slateink focus:outline-none focus:border-sage-dark" />
+        </div>
+      `).join('');
+    }
+    function checkEx1_1() {
+      let c = 0;
+      ex1_1Data.forEach((item, i) => {
+        const val = document.getElementById(`e11-in-${i}`).value.trim().toLowerCase();
+        const row = document.getElementById(`e11-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex items-center justify-between gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex items-center justify-between gap-2';
+        }
+      });
+      updateScore('p1', 'e1', c);
+      setFeedback('ex1-1-fb', c, ex1_1Data.length);
+    }
+    function resetEx1_1() {
+      renderEx1_1();
+      updateScore('p1', 'e1', 0);
+      document.getElementById('ex1-1-fb').classList.add('hidden');
+    }
+
+    // 1.2 Habitat Definitions Match
+    const ex1_2Data = [
+      { def: 'A dense tropical forest with thick vegetation', answer: 'jungle' },
+      { def: 'A large dry area of land with very little water and few plants', answer: 'desert' },
+      { def: 'A large area of water surrounded by land', answer: 'lake' },
+      { def: 'A large hole in the ground or in the side of a hill', answer: 'cave' },
+      { def: 'A large salty body of water connected to an ocean', answer: 'sea' },
+      { def: 'A natural flow of water moving towards a sea or lake', answer: 'river' },
+      { def: 'A very tall highland with steep sides', answer: 'mountain' },
+      { def: 'A large area covered chiefly with trees and undergrowth', answer: 'forest' },
+      { def: 'Wet, muddy land covered with shallow water and plants', answer: 'swamp' },
+    ];
+    const habitatOpts = ['cave', 'desert', 'forest', 'jungle', 'lake', 'mountain', 'river', 'sea', 'swamp'];
+    function renderEx1_2() {
+      document.getElementById('ex1-2-list').innerHTML = ex1_2Data.map((item, i) => `
+        <div id="e12-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span class="text-sm font-medium text-slateink">${i + 1}. ${item.def}</span>
+          <select id="e12-sel-${i}" class="px-3 py-1.5 rounded-lg border border-stone-300 bg-white text-sm font-bold text-slateink">
+            <option value="">-- Select --</option>
+            ${habitatOpts.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+        </div>
+      `).join('');
+    }
+    function checkEx1_2() {
+      let c = 0;
+      ex1_2Data.forEach((item, i) => {
+        const val = document.getElementById(`e12-sel-${i}`).value;
+        const row = document.getElementById(`e12-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        }
+      });
+      updateScore('p1', 'e2', c);
+      setFeedback('ex1-2-fb', c, ex1_2Data.length);
+    }
+    function resetEx1_2() {
+      renderEx1_2();
+      updateScore('p1', 'e2', 0);
+      document.getElementById('ex1-2-fb').classList.add('hidden');
+    }
+
+    // 1.3 Odd One Out
+    const ex1_3Data = [
+      { words: ['dolphin', 'octopus', 'blue whale', 'camel'], answer: 'camel' },
+      { words: ['forest', 'desert', 'jungle', 'goose'], answer: 'goose' },
+      { words: ['owl', 'parrot', 'bat', 'rhino'], answer: 'rhino' },
+      { words: ['goat', 'bull', 'goose', 'cheetah'], answer: 'cheetah' },
+      { words: ['lake', 'river', 'sea', 'cave'], answer: 'cave' },
+      { words: ['moose', 'squirrel', 'hedgehog', 'penguin'], answer: 'penguin' },
+    ];
+    let ex1_3Sel = {};
+    function renderEx1_3() {
+      document.getElementById('ex1-3-list').innerHTML = ex1_3Data.map((item, i) => `
+        <div id="e13-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex flex-wrap items-center gap-2">
+          <span class="text-xs font-bold text-stone-400 w-12">Set ${i + 1}:</span>
+          <div class="flex flex-wrap gap-2 flex-1">
+            ${item.words.map(w => `
+              <button type="button" onclick="pickEx1_3(${i}, '${w}')" class="px-3.5 py-1.5 rounded-lg text-sm font-bold border transition ${
+                ex1_3Sel[i] === w ? 'bg-sage-dark text-white border-sage-dark' : 'bg-white text-slateink border-stone-300 hover:border-sage-dark'
+              }">${w}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx1_3(i, w) {
+      ex1_3Sel[i] = w;
+      renderEx1_3();
+    }
+    function checkEx1_3() {
+      let c = 0;
+      ex1_3Data.forEach((item, i) => {
+        const row = document.getElementById(`e13-row-${i}`);
+        if (ex1_3Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex flex-wrap items-center gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex flex-wrap items-center gap-2';
+        }
+      });
+      updateScore('p1', 'e3', c);
+      setFeedback('ex1-3-fb', c, ex1_3Data.length);
+    }
+    function resetEx1_3() {
+      ex1_3Sel = {};
+      renderEx1_3();
+      updateScore('p1', 'e3', 0);
+      document.getElementById('ex1-3-fb').classList.add('hidden');
+    }
+
+    // 1.4 Spelling Check
+    const ex1_4Data = [
+      { opts: ['armadillo', 'armadilo'], answer: 'armadillo' },
+      { opts: ['squirel', 'squirrel'], answer: 'squirrel' },
+      { opts: ['cheetah', 'cheeta'], answer: 'cheetah' },
+      { opts: ['hedghog', 'hedgehog'], answer: 'hedgehog' },
+      { opts: ['ostrich', 'ostritch'], answer: 'ostrich' },
+      { opts: ['kangarou', 'kangaroo'], answer: 'kangaroo' },
+      { opts: ['coyote', 'coyotte'], answer: 'coyote' },
+      { opts: ['penguine', 'penguin'], answer: 'penguin' },
+    ];
+    let ex1_4Sel = {};
+    function renderEx1_4() {
+      document.getElementById('ex1-4-list').innerHTML = ex1_4Data.map((item, i) => `
+        <div id="e14-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex items-center justify-between gap-2">
+          <span class="text-xs font-bold text-stone-400">${i + 1}.</span>
+          <div class="flex gap-2 flex-1">
+            ${item.opts.map(o => `
+              <button type="button" onclick="pickEx1_4(${i}, '${o}')" class="flex-1 py-1.5 rounded-lg text-sm font-bold border transition ${
+                ex1_4Sel[i] === o ? 'bg-sage-dark text-white border-sage-dark' : 'bg-white text-slateink border-stone-300 hover:border-sage-dark'
+              }">${o}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx1_4(i, o) {
+      ex1_4Sel[i] = o;
+      renderEx1_4();
+    }
+    function checkEx1_4() {
+      let c = 0;
+      ex1_4Data.forEach((item, i) => {
+        const row = document.getElementById(`e14-row-${i}`);
+        if (ex1_4Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex items-center justify-between gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex items-center justify-between gap-2';
+        }
+      });
+      updateScore('p1', 'e4', c);
+      setFeedback('ex1-4-fb', c, ex1_4Data.length);
+    }
+    function resetEx1_4() {
+      ex1_4Sel = {};
+      renderEx1_4();
+      updateScore('p1', 'e4', 0);
+      document.getElementById('ex1-4-fb').classList.add('hidden');
+    }
+
+    // 1.5 Missing Letters
+    const ex1_5Data = [
+      { pattern: 'm _ _ s _', clue: 'large forest animal with big antlers', answer: 'moose' },
+      { pattern: 'g _ _ s _', clue: 'white farm bird that can swim', answer: 'goose' },
+      { pattern: 'r h _ n _', clue: 'large grey animal with a horn on its nose', answer: 'rhino' },
+      { pattern: 'p _ r r _ t', clue: 'colorful bird that can copy words', answer: 'parrot' },
+      { pattern: 'b _ l l', clue: 'strong male farm animal with horns', answer: 'bull' },
+      { pattern: 'd _ s _ r t', clue: 'very hot and dry place with sand', answer: 'desert' },
+      { pattern: 's w _ m p', clue: 'wet muddy habitat where crocodiles live', answer: 'swamp' },
+      { pattern: 's n _ k _', clue: 'long reptile with no legs', answer: 'snake' },
+    ];
+    function renderEx1_5() {
+      document.getElementById('ex1-5-list').innerHTML = ex1_5Data.map((item, i) => `
+        <div id="e15-row-${i}" class="p-3.5 rounded-xl bg-cream border border-stone-200 space-y-2">
+          <div class="flex items-center justify-between">
+            <span class="font-mono text-sm font-bold text-slateink">${i + 1}. ${item.pattern}</span>
+          </div>
+          <p class="text-xs text-stone-500">${item.clue}</p>
+          <input id="e15-in-${i}" type="text" placeholder="Type full word" class="w-full px-3 py-1.5 rounded-lg border border-stone-300 bg-white text-sm font-semibold text-slateink focus:outline-none focus:border-sage-dark" />
+        </div>
+      `).join('');
+    }
+    function checkEx1_5() {
+      let c = 0;
+      ex1_5Data.forEach((item, i) => {
+        const val = document.getElementById(`e15-in-${i}`).value.trim().toLowerCase();
+        const row = document.getElementById(`e15-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3.5 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2';
+        } else {
+          row.className = 'p-3.5 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2';
+        }
+      });
+      updateScore('p1', 'e5', c);
+      setFeedback('ex1-5-fb', c, ex1_5Data.length);
+    }
+    function resetEx1_5() {
+      renderEx1_5();
+      updateScore('p1', 'e5', 0);
+      document.getElementById('ex1-5-fb').classList.add('hidden');
+    }
+
+    // ==========================================
+    // PAGE 2: VOCABULARY PRACTICE
+    // ==========================================
+    // 2.1 Land, Water, or Both?
+    const ex2_1Data = [
+      { word: 'dolphin', answer: 'Water' },
+      { word: 'camel', answer: 'Land' },
+      { word: 'frog', answer: 'Both' },
+      { word: 'crocodile', answer: 'Both' },
+      { word: 'octopus', answer: 'Water' },
+      { word: 'moose', answer: 'Land' },
+      { word: 'penguin', answer: 'Both' },
+      { word: 'coyote', answer: 'Land' },
+      { word: 'blue whale', answer: 'Water' },
+      { word: 'goose', answer: 'Both' },
+      { word: 'armadillo', answer: 'Land' },
+      { word: 'cheetah', answer: 'Land' },
+    ];
+    let ex2_1Sel = {};
+    function renderEx2_1() {
+      document.getElementById('ex2-1-list').innerHTML = ex2_1Data.map((item, i) => `
+        <div id="e21-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 space-y-2">
+          <div class="text-sm font-bold text-slateink capitalize">${i + 1}. ${item.word}</div>
+          <div class="flex gap-1.5">
+            ${['Land', 'Water', 'Both'].map(opt => `
+              <button type="button" onclick="pickEx2_1(${i}, '${opt}')" class="flex-1 py-1 rounded-lg text-xs font-bold border transition ${
+                ex2_1Sel[i] === opt ? 'bg-lavender-dark text-white border-lavender-dark' : 'bg-white text-stone-600 border-stone-300 hover:border-lavender-dark'
+              }">${opt}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx2_1(i, opt) {
+      ex2_1Sel[i] = opt;
+      renderEx2_1();
+    }
+    function checkEx2_1() {
+      let c = 0;
+      ex2_1Data.forEach((item, i) => {
+        const row = document.getElementById(`e21-row-${i}`);
+        if (ex2_1Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2';
+        }
+      });
+      updateScore('p2', 'e1', c);
+      setFeedback('ex2-1-fb', c, ex2_1Data.length);
+    }
+    function resetEx2_1() {
+      ex2_1Sel = {};
+      renderEx2_1();
+      updateScore('p2', 'e1', 0);
+      document.getElementById('ex2-1-fb').classList.add('hidden');
+    }
+
+    // 2.2 Where Do They Live?
+    const ex2_2Data = [
+      { pre: 'Bats usually sleep upside down in a dark', post: '.', answer: 'cave' },
+      { pre: 'Camels can walk for days across the hot', post: '.', answer: 'desert' },
+      { pre: 'Crocodiles often hide in muddy rivers and', post: '.', answer: 'swamps' },
+      { pre: 'Moose and owls live among the tall trees in the', post: '.', answer: 'forest' },
+      { pre: 'Monkeys climb vines and trees in the tropical', post: '.', answer: 'jungle' },
+      { pre: 'Wild goats are great at climbing high', post: '.', answer: 'mountains' },
+      { pre: 'Blue whales and dolphins swim in the deep', post: '.', answer: 'sea' },
+      { pre: 'Ducks and frogs live around a quiet', post: '.', answer: 'lake' },
+    ];
+    const ex2_2Opts = ['cave', 'desert', 'forest', 'jungle', 'lake', 'mountains', 'sea', 'swamps'];
+    function renderEx2_2() {
+      document.getElementById('ex2-2-list').innerHTML = ex2_2Data.map((item, i) => `
+        <div id="e22-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 text-sm flex flex-wrap items-center gap-1.5">
+          <span class="font-bold text-stone-400 mr-1">${i + 1}.</span>
+          <span>${item.pre}</span>
+          <select id="e22-sel-${i}" class="px-2.5 py-1 rounded-lg border border-stone-300 bg-white font-bold text-lavender-dark">
+            <option value="">-- select --</option>
+            ${ex2_2Opts.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+          <span>${item.post}</span>
+        </div>
+      `).join('');
+    }
+    function checkEx2_2() {
+      let c = 0;
+      ex2_2Data.forEach((item, i) => {
+        const val = document.getElementById(`e22-sel-${i}`).value;
+        const row = document.getElementById(`e22-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-sm flex flex-wrap items-center gap-1.5';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 text-sm flex flex-wrap items-center gap-1.5';
+        }
+      });
+      updateScore('p2', 'e2', c);
+      setFeedback('ex2-2-fb', c, ex2_2Data.length);
+    }
+    function resetEx2_2() {
+      renderEx2_2();
+      updateScore('p2', 'e2', 0);
+      document.getElementById('ex2-2-fb').classList.add('hidden');
+    }
+
+    // 2.3 Animal Actions
+    const ex2_3Data = [
+      { pre: 'Kangaroos', post: 'very far with their strong back legs.', answer: 'jump' },
+      { pre: 'Bats are the only mammals that can truly', post: '.', answer: 'fly' },
+      { pre: 'Snakes have no legs, so they', post: 'on the ground.', answer: 'slither' },
+      { pre: 'Armadillos use their front claws to', post: 'tunnels underground.', answer: 'dig' },
+      { pre: 'Cheetahs can', post: 'faster than any other land animal.', answer: 'run' },
+      { pre: 'Monkeys', post: 'trees easily to find fruit.', answer: 'climb' },
+      { pre: 'Dolphins', post: 'fast in the ocean.', answer: 'swim' },
+      { pre: 'Penguins cannot fly, they', post: 'on ice and swim in cold water.', answer: 'walk' },
+    ];
+    const actionOpts = ['climb', 'dig', 'fly', 'jump', 'run', 'slither', 'swim', 'walk'];
+    function renderEx2_3() {
+      document.getElementById('ex2-3-list').innerHTML = ex2_3Data.map((item, i) => `
+        <div id="e23-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 text-sm flex flex-wrap items-center gap-1.5">
+          <span class="font-bold text-stone-400 mr-1">${i + 1}.</span>
+          <span>${item.pre}</span>
+          <select id="e23-sel-${i}" class="px-2.5 py-1 rounded-lg border border-stone-300 bg-white font-bold text-lavender-dark">
+            <option value="">-- verb --</option>
+            ${actionOpts.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+          <span>${item.post}</span>
+        </div>
+      `).join('');
+    }
+    function checkEx2_3() {
+      let c = 0;
+      ex2_3Data.forEach((item, i) => {
+        const val = document.getElementById(`e23-sel-${i}`).value;
+        const row = document.getElementById(`e23-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-sm flex flex-wrap items-center gap-1.5';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 text-sm flex flex-wrap items-center gap-1.5';
+        }
+      });
+      updateScore('p2', 'e3', c);
+      setFeedback('ex2-3-fb', c, ex2_3Data.length);
+    }
+    function resetEx2_3() {
+      renderEx2_3();
+      updateScore('p2', 'e3', 0);
+      document.getElementById('ex2-3-fb').classList.add('hidden');
+    }
+
+    // 2.4 Alphabetical Order
+    const ex2_4Correct = ['armadillo', 'bull', 'camel', 'cheetah', 'coyote', 'dolphin', 'goat', 'goose'];
+    const ex2_4Initial = ['goat', 'camel', 'dolphin', 'armadillo', 'goose', 'cheetah', 'bull', 'coyote'];
+    let ex2_4Bank = [...ex2_4Initial];
+    let ex2_4Placed = [];
+    function renderEx2_4() {
+      const target = document.getElementById('ex2-4-target');
+      const bank = document.getElementById('ex2-4-bank');
+      target.innerHTML = ex2_4Placed.length === 0
+        ? '<span class="text-xs text-stone-400 self-center">Click words below in A-to-Z order...</span>'
+        : ex2_4Placed.map((w, idx) => `
+          <button type="button" onclick="undoEx2_4(${idx})" class="px-3 py-1.5 rounded-lg bg-lavender-light text-lavender-dark text-sm font-bold hover:bg-rose-100 hover:text-rose-700 transition">
+            ${idx + 1}. ${w}
+          </button>
+        `).join('');
+      bank.innerHTML = ex2_4Bank.map((w, idx) => `
+        <button type="button" onclick="pickEx2_4(${idx})" class="px-3.5 py-1.5 rounded-lg bg-white border border-stone-300 text-sm font-bold text-slateink hover:border-lavender-dark transition">
+          ${w}
+        </button>
+      `).join('');
+    }
+    function pickEx2_4(idx) {
+      ex2_4Placed.push(ex2_4Bank.splice(idx, 1)[0]);
+      renderEx2_4();
+    }
+    function undoEx2_4(idx) {
+      ex2_4Bank.push(ex2_4Placed.splice(idx, 1)[0]);
+      renderEx2_4();
+    }
+    function checkEx2_4() {
+      let c = 0;
+      ex2_4Placed.forEach((w, i) => {
+        if (w === ex2_4Correct[i]) c++;
+      });
+      updateScore('p2', 'e4', c);
+      setFeedback('ex2-4-fb', c, ex2_4Correct.length);
+    }
+    function resetEx2_4() {
+      ex2_4Bank = [...ex2_4Initial];
+      ex2_4Placed = [];
+      renderEx2_4();
+      updateScore('p2', 'e4', 0);
+      document.getElementById('ex2-4-fb').classList.add('hidden');
+    }
+
+    // 2.5 Guess the Animal Riddles
+    const ex2_5Data = [
+      { clue: 'I have a hard shell, I sleep 16 hours a day, and I curl into a ball when I see a dog.', answer: 'armadillo' },
+      { clue: 'I am a mammal, I sleep in caves during the day, and I can fly at night.', answer: 'bat' },
+      { clue: 'I live in the desert and store fat in my humps to survive without water.', answer: 'camel' },
+      { clue: 'I am the tallest animal on land and I have a very long neck.', answer: 'giraffe' },
+      { clue: 'I am a large bird that cannot fly, but I can run very fast.', answer: 'ostrich' },
+      { clue: 'I am black and white, I love bamboo, and I live in China.', answer: 'panda' },
+    ];
+    function renderEx2_5() {
+      document.getElementById('ex2-5-list').innerHTML = ex2_5Data.map((item, i) => `
+        <div id="e25-row-${i}" class="p-4 rounded-xl bg-cream border border-stone-200 space-y-2.5">
+          <p class="text-sm font-medium text-slateink">${i + 1}. ${item.clue}</p>
+          <input id="e25-in-${i}" type="text" placeholder="Type animal name" class="w-full px-3 py-1.5 rounded-lg border border-stone-300 bg-white text-sm font-semibold text-slateink focus:outline-none focus:border-lavender-dark" />
+        </div>
+      `).join('');
+    }
+    function checkEx2_5() {
+      let c = 0;
+      ex2_5Data.forEach((item, i) => {
+        const val = document.getElementById(`e25-in-${i}`).value.trim().toLowerCase();
+        const row = document.getElementById(`e25-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-4 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2.5';
+        } else {
+          row.className = 'p-4 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2.5';
+        }
+      });
+      updateScore('p2', 'e5', c);
+      setFeedback('ex2-5-fb', c, ex2_5Data.length);
+    }
+    function resetEx2_5() {
+      renderEx2_5();
+      updateScore('p2', 'e5', 0);
+      document.getElementById('ex2-5-fb').classList.add('hidden');
+    }
+
+    // ==========================================
+    // PAGE 3: GRAMMAR LAB
+    // ==========================================
+    function switchGrammarRef(num) {
+      for (let i = 1; i <= 3; i++) {
+        document.getElementById(`gref-${i}`).classList.toggle('hidden', i !== num);
+        const btn = document.getElementById(`gref-btn-${i}`);
+        btn.className = i === num
+          ? 'gref-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition bg-sage-dark text-white'
+          : 'gref-btn px-3.5 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition bg-cream text-stone-600 hover:bg-stone-100';
+      }
+    }
+    function toggleUA(id) {
+      document.getElementById(id).classList.toggle('hidden');
+    }
+
+    // 3.1 Frequency Scale Match
+    const ex3_1Data = [
+      { pct: '100%', answer: 'always' },
+      { pct: '95%', answer: 'usually' },
+      { pct: '75%', answer: 'often' },
+      { pct: '50%', answer: 'sometimes' },
+      { pct: '25%', answer: 'rarely' },
+      { pct: '5%', answer: 'hardly ever' },
+      { pct: '0%', answer: 'never' },
+    ];
+    const freqOpts = ['always', 'hardly ever', 'never', 'often', 'rarely', 'sometimes', 'usually'];
+    function renderEx3_1() {
+      document.getElementById('ex3-1-list').innerHTML = ex3_1Data.map((item, i) => `
+        <div id="e31-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex items-center justify-between gap-2">
+          <span class="text-sm font-extrabold text-slateink">${item.pct}</span>
+          <select id="e31-sel-${i}" class="px-2 py-1 rounded-lg border border-stone-300 bg-white text-xs sm:text-sm font-bold text-slateink">
+            <option value="">-- select --</option>
+            ${freqOpts.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+        </div>
+      `).join('');
+    }
+    function checkEx3_1() {
+      let c = 0;
+      ex3_1Data.forEach((item, i) => {
+        const val = document.getElementById(`e31-sel-${i}`).value;
+        const row = document.getElementById(`e31-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex items-center justify-between gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex items-center justify-between gap-2';
+        }
+      });
+      updateScore('p3', 'e1', c);
+      setFeedback('ex3-1-fb', c, ex3_1Data.length);
+    }
+    function resetEx3_1() {
+      renderEx3_1();
+      updateScore('p3', 'e1', 0);
+      document.getElementById('ex3-1-fb').classList.add('hidden');
+    }
+
+    // 3.2 Word Order — Place the Adverb
+    const ex3_2Data = [
+      { words: ['eat', 'always', 'Lions', 'meat.'], answer: 'Lions always eat meat.' },
+      { words: ['happy', 'usually', 'Alex', 'is', 'in the zoo.'], answer: 'Alex is usually happy in the zoo.' },
+      { words: ['try', 'sometimes', 'Penguins', 'to escape.'], answer: 'Penguins sometimes try to escape.' },
+      { words: ['are', 'awake', 'rarely', 'Owls', 'at noon.'], answer: 'Owls are rarely awake at noon.' },
+      { words: ['cold weather.', 'Armadillos', 'like', 'never'], answer: 'Armadillos never like cold weather.' },
+      { words: ['walk', 'always', 'Camels', 'can', 'in the desert.'], answer: 'Camels can always walk in the desert.' },
+    ];
+    let ex3_2State = [];
+    function initEx3_2() {
+      ex3_2State = ex3_2Data.map(d => ({ bank: [...d.words], placed: [] }));
+      renderEx3_2();
+    }
+    function renderEx3_2() {
+      document.getElementById('ex3-2-list').innerHTML = ex3_2Data.map((item, i) => {
+        const st = ex3_2State[i];
+        return `
+          <div id="e32-row-${i}" class="p-3.5 rounded-xl bg-cream border border-stone-200 space-y-2">
+            <div class="text-xs font-bold text-stone-400">Sentence ${i + 1}</div>
+            <div class="min-h-[40px] p-2 rounded-lg bg-white border border-dashed border-stone-300 flex flex-wrap gap-1.5">
+              ${st.placed.length === 0 ? '<span class="text-xs text-stone-400 self-center">Click words below...</span>' : ''}
+              ${st.placed.map((w, idx) => `
+                <button type="button" onclick="undoEx3_2(${i}, ${idx})" class="px-2.5 py-1 rounded-md bg-sage-light text-sage-dark text-xs sm:text-sm font-bold hover:bg-rose-100 hover:text-rose-700">${w}</button>
+              `).join('')}
+            </div>
+            <div class="flex flex-wrap gap-1.5">
+              ${st.bank.map((w, idx) => `
+                <button type="button" onclick="pickEx3_2(${i}, ${idx})" class="px-2.5 py-1 rounded-md bg-white border border-stone-300 text-xs sm:text-sm font-bold text-slateink hover:border-sage-dark">${w}</button>
+              `).join('')}
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+    function pickEx3_2(i, idx) {
+      ex3_2State[i].placed.push(ex3_2State[i].bank.splice(idx, 1)[0]);
+      renderEx3_2();
+    }
+    function undoEx3_2(i, idx) {
+      ex3_2State[i].bank.push(ex3_2State[i].placed.splice(idx, 1)[0]);
+      renderEx3_2();
+    }
+    function checkEx3_2() {
+      let c = 0;
+      ex3_2Data.forEach((item, i) => {
+        const built = ex3_2State[i].placed.join(' ');
+        const row = document.getElementById(`e32-row-${i}`);
+        if (built === item.answer) {
+          c++;
+          row.className = 'p-3.5 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2';
+        } else {
+          row.className = 'p-3.5 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2';
+        }
+      });
+      updateScore('p3', 'e2', c);
+      setFeedback('ex3-2-fb', c, ex3_2Data.length);
+    }
+    function resetEx3_2() {
+      initEx3_2();
+      updateScore('p3', 'e2', 0);
+      document.getElementById('ex3-2-fb').classList.add('hidden');
+    }
+
+    // 3.3 Present Simple — Choose the Correct Form
+    const ex3_3Data = [
+      { pre: 'A cheetah', opts: ['run', 'runs'], post: 'very fast.', answer: 'runs' },
+      { pre: 'Penguins', opts: ['live', 'lives'], post: 'in cold places.', answer: 'live' },
+      { pre: 'A giraffe', opts: ["don't", "doesn't"], post: 'eat meat.', answer: "doesn't" },
+      { pre: 'Bats', opts: ["don't", "doesn't"], post: 'fly in the morning.', answer: "don't" },
+      { pre: '', opts: ['Do', 'Does'], post: 'a camel live in the forest?', answer: 'Does' },
+      { pre: '', opts: ['Do', 'Does'], post: 'squirrels climb trees?', answer: 'Do' },
+      { pre: 'Maddy', opts: ['sleep', 'sleeps'], post: 'under the ground.', answer: 'sleeps' },
+      { pre: 'Alex', opts: ['enjoy', 'enjoys'], post: 'performing for visitors.', answer: 'enjoys' },
+    ];
+    let ex3_3Sel = {};
+    function renderEx3_3() {
+      document.getElementById('ex3-3-list').innerHTML = ex3_3Data.map((item, i) => `
+        <div id="e33-row-${i}" class="p-3.5 rounded-xl bg-cream border border-stone-200 text-sm space-y-2">
+          <p class="font-medium text-slateink">${i + 1}. ${item.pre} <strong class="text-sage-dark">[ ${ex3_3Sel[i] || '...'} ]</strong> ${item.post}</p>
+          <div class="flex gap-2">
+            ${item.opts.map(o => `
+              <button type="button" onclick="pickEx3_3(${i}, '${o.replace("'", "\\'")}')" class="flex-1 py-1 rounded-lg text-xs font-bold border transition ${
+                ex3_3Sel[i] === o ? 'bg-sage-dark text-white border-sage-dark' : 'bg-white text-slateink border-stone-300 hover:border-sage-dark'
+              }">${o}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx3_3(i, o) {
+      ex3_3Sel[i] = o;
+      renderEx3_3();
+    }
+    function checkEx3_3() {
+      let c = 0;
+      ex3_3Data.forEach((item, i) => {
+        const row = document.getElementById(`e33-row-${i}`);
+        if (ex3_3Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-3.5 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-sm space-y-2';
+        } else {
+          row.className = 'p-3.5 rounded-xl bg-rose-50 border-2 border-rose-400 text-sm space-y-2';
+        }
+      });
+      updateScore('p3', 'e3', c);
+      setFeedback('ex3-3-fb', c, ex3_3Data.length);
+    }
+    function resetEx3_3() {
+      ex3_3Sel = {};
+      renderEx3_3();
+      updateScore('p3', 'e3', 0);
+      document.getElementById('ex3-3-fb').classList.add('hidden');
+    }
+
+    // 3.4 Wh-Questions Complete
+    const ex3_4Data = [
+      { q: 'do armadillos live? — In South and Central America.', answer: 'Where' },
+      { q: 'do pandas eat? — Bamboo.', answer: 'What' },
+      { q: 'do penguins want to go to Antarctica? — Because they want to be free.', answer: 'Why' },
+      { q: 'does Maddy usually eat? — In the early morning and evening.', answer: 'When' },
+      { q: 'looks after the animals at the zoo? — The zookeepers.', answer: 'Who' },
+      { q: 'do penguins escape from the zoo? — They dig a tunnel.', answer: 'How' },
+      { q: 'animal is faster: a cheetah or an ostrich? — A cheetah.', answer: 'Which' },
+    ];
+    const whOpts = ['How', 'What', 'When', 'Where', 'Which', 'Who', 'Why'];
+    function renderEx3_4() {
+      document.getElementById('ex3-4-list').innerHTML = ex3_4Data.map((item, i) => `
+        <div id="e34-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 text-sm flex flex-wrap items-center gap-1.5">
+          <span class="font-bold text-stone-400 mr-1">${i + 1}.</span>
+          <select id="e34-sel-${i}" class="px-2.5 py-1 rounded-lg border border-stone-300 bg-white font-bold text-sage-dark">
+            <option value="">-- Wh? --</option>
+            ${whOpts.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+          <span>${item.q}</span>
+        </div>
+      `).join('');
+    }
+    function checkEx3_4() {
+      let c = 0;
+      ex3_4Data.forEach((item, i) => {
+        const val = document.getElementById(`e34-sel-${i}`).value;
+        const row = document.getElementById(`e34-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-sm flex flex-wrap items-center gap-1.5';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 text-sm flex flex-wrap items-center gap-1.5';
+        }
+      });
+      updateScore('p3', 'e4', c);
+      setFeedback('ex3-4-fb', c, ex3_4Data.length);
+    }
+    function resetEx3_4() {
+      renderEx3_4();
+      updateScore('p3', 'e4', 0);
+      document.getElementById('ex3-4-fb').classList.add('hidden');
+    }
+
+    // 3.5 Articles
+    const ex3_5Data = [
+      { pre: '', post: 'ostrich is a very fast bird.', answer: 'an' },
+      { pre: '', post: 'sun is very hot in the desert today.', answer: 'the' },
+      { pre: '', post: 'cats like drinking milk.', answer: '—' },
+      { pre: 'Look! There is', post: 'owl in the tree.', answer: 'an' },
+      { pre: 'A kangaroo carries its baby in', post: 'pouch.', answer: 'a' },
+      { pre: 'I like', post: 'dogs because they are friendly.', answer: '—' },
+      { pre: 'She saw', post: 'octopus at the aquarium.', answer: 'an' },
+      { pre: '', post: 'giraffe has a very long neck.', answer: 'a' },
+      { pre: 'Give me', post: 'book about wild animals on your desk.', answer: 'the' },
+      { pre: '', post: 'snakes have no legs.', answer: '—' },
+    ];
+    function renderEx3_5() {
+      document.getElementById('ex3-5-list').innerHTML = ex3_5Data.map((item, i) => `
+        <div id="e35-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 text-sm flex flex-wrap items-center gap-1.5">
+          <span class="font-bold text-stone-400 mr-1">${i + 1}.</span>
+          ${item.pre ? `<span>${item.pre}</span>` : ''}
+          <select id="e35-sel-${i}" class="px-2 py-1 rounded-lg border border-stone-300 bg-white font-bold text-sage-dark">
+            <option value="">--</option>
+            <option value="a">a</option>
+            <option value="an">an</option>
+            <option value="the">the</option>
+            <option value="—">— (zero)</option>
+          </select>
+          <span>${item.post}</span>
+        </div>
+      `).join('');
+    }
+    function checkEx3_5() {
+      let c = 0;
+      ex3_5Data.forEach((item, i) => {
+        const val = document.getElementById(`e35-sel-${i}`).value;
+        const row = document.getElementById(`e35-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 text-sm flex flex-wrap items-center gap-1.5';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 text-sm flex flex-wrap items-center gap-1.5';
+        }
+      });
+      updateScore('p3', 'e5', c);
+      setFeedback('ex3-5-fb', c, ex3_5Data.length);
+    }
+    function resetEx3_5() {
+      renderEx3_5();
+      updateScore('p3', 'e5', 0);
+      document.getElementById('ex3-5-fb').classList.add('hidden');
+    }
+
+    // 3.6 Spot and Fix the Mistake
+    const ex3_6Data = [
+      { wrong: 'Does a lion eats meat?', opts: ['Does a lion eat meat?', 'Do a lion eats meat?', 'Does a lion eating meat?'], answer: 0 },
+      { wrong: 'She always is late for class.', opts: ['She is late always for class.', 'She is always late for class.', 'Always she is late for class.'], answer: 1 },
+      { wrong: 'I can see a elephant at the zoo.', opts: ['I can see an elephant at the zoo.', 'I can see elephant at the zoo.', 'I can sees an elephant at the zoo.'], answer: 0 },
+      { wrong: 'Penguins lives in Antarctica.', opts: ['Penguins living in Antarctica.', 'Penguins is live in Antarctica.', 'Penguins live in Antarctica.'], answer: 2 },
+      { wrong: 'Where does frogs live?', opts: ['Where do frogs lives?', 'Where do frogs live?', 'Where are frogs live?'], answer: 1 },
+      { wrong: 'A sun is bright today.', opts: ['An sun is bright today.', 'Sun is bright today.', 'The sun is bright today.'], answer: 2 },
+    ];
+    let ex3_6Sel = {};
+    function renderEx3_6() {
+      document.getElementById('ex3-6-list').innerHTML = ex3_6Data.map((item, i) => `
+        <div id="e36-row-${i}" class="p-4 rounded-xl bg-cream border border-stone-200 space-y-2">
+          <div class="text-xs font-bold uppercase text-rose-600">Mistake ${i + 1}: "${item.wrong}"</div>
+          <div class="space-y-1.5">
+            ${item.opts.map((opt, idx) => `
+              <button type="button" onclick="pickEx3_6(${i}, ${idx})" class="w-full text-left px-3 py-1.5 rounded-lg text-xs sm:text-sm font-semibold border transition ${
+                ex3_6Sel[i] === idx ? 'bg-sage-dark text-white border-sage-dark' : 'bg-white text-slateink border-stone-300 hover:border-sage-dark'
+              }">${opt}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx3_6(i, idx) {
+      ex3_6Sel[i] = idx;
+      renderEx3_6();
+    }
+    function checkEx3_6() {
+      let c = 0;
+      ex3_6Data.forEach((item, i) => {
+        const row = document.getElementById(`e36-row-${i}`);
+        if (ex3_6Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-4 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2';
+        } else {
+          row.className = 'p-4 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2';
+        }
+      });
+      updateScore('p3', 'e6', c);
+      setFeedback('ex3-6-fb', c, ex3_6Data.length);
+    }
+    function resetEx3_6() {
+      ex3_6Sel = {};
+      renderEx3_6();
+      updateScore('p3', 'e6', 0);
+      document.getElementById('ex3-6-fb').classList.add('hidden');
+    }
+
+    // ==========================================
+    // PAGE 4: READING & TASKS
+    // ==========================================
+    function toggleReadingClues() {
+      const p = document.getElementById('reading-passage');
+      const legend = document.getElementById('clues-legend');
+      const btn = document.getElementById('clues-btn');
+      p.classList.toggle('clues-on');
+      const on = p.classList.contains('clues-on');
+      legend.classList.toggle('hidden', !on);
+      btn.textContent = on ? 'Hide Grammar Clues' : 'Highlight Grammar Clues';
+    }
+
+    // 4.1 True or False
+    const ex4_1Data = [
+      { text: 'Maddy is a pet dog that lives in Flavio’s house in Brazil.', answer: false },
+      { text: 'Armadillos usually sleep for sixteen hours a day under the ground.', answer: true },
+      { text: 'Maddy often goes out in the hot sun.', answer: false },
+      { text: 'Maddy sometimes swims in the river for up to six minutes.', answer: true },
+      { text: 'Camels store fat in their humps to survive in the dry desert.', answer: true },
+      { text: 'Bats usually hunt during the day and sleep in trees.', answer: false },
+    ];
+    let ex4_1Sel = {};
+    function renderEx4_1() {
+      document.getElementById('ex4-1-list').innerHTML = ex4_1Data.map((item, i) => `
+        <div id="e41-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span class="text-sm font-medium text-slateink">${i + 1}. ${item.text}</span>
+          <div class="flex gap-2 flex-shrink-0">
+            <button type="button" onclick="pickEx4_1(${i}, true)" class="px-3.5 py-1 rounded-lg text-xs font-bold border transition ${
+              ex4_1Sel[i] === true ? 'bg-lavender-dark text-white border-lavender-dark' : 'bg-white text-slateink border-stone-300'
+            }">True</button>
+            <button type="button" onclick="pickEx4_1(${i}, false)" class="px-3.5 py-1 rounded-lg text-xs font-bold border transition ${
+              ex4_1Sel[i] === false ? 'bg-lavender-dark text-white border-lavender-dark' : 'bg-white text-slateink border-stone-300'
+            }">False</button>
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx4_1(i, val) {
+      ex4_1Sel[i] = val;
+      renderEx4_1();
+    }
+    function checkEx4_1() {
+      let c = 0;
+      ex4_1Data.forEach((item, i) => {
+        const row = document.getElementById(`e41-row-${i}`);
+        if (ex4_1Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        }
+      });
+      updateScore('p4', 'e1', c);
+      setFeedback('ex4-1-fb', c, ex4_1Data.length);
+    }
+    function resetEx4_1() {
+      ex4_1Sel = {};
+      renderEx4_1();
+      updateScore('p4', 'e1', 0);
+      document.getElementById('ex4-1-fb').classList.add('hidden');
+    }
+
+    // 4.2 Reading Comprehension
+    const ex4_2Data = [
+      { q: 'When does Maddy always eat?', opts: ['At noon', 'In the early morning and evening', 'Only at midnight'], answer: 1 },
+      { q: 'What does Maddy do when she sees a dog?', opts: ['She runs into the forest', 'She climbs a tree', 'She curls up in a small ball'], answer: 2 },
+      { q: 'Which two desert animals run across the sand in Paragraph 2?', opts: ['Coyotes and ostriches', 'Moose and owls', 'Goats and bats'], answer: 0 },
+      { q: 'How do crocodiles cool down?', opts: ['By digging in the sand', 'By opening their mouths wide', 'By sleeping in caves'], answer: 1 },
+      { q: 'Where do bats usually rest during the day?', opts: ['In muddy swamps', 'In high mountains', 'In dark caves'], answer: 2 },
+    ];
+    let ex4_2Sel = {};
+    function renderEx4_2() {
+      document.getElementById('ex4-2-list').innerHTML = ex4_2Data.map((item, i) => `
+        <div id="e42-row-${i}" class="p-4 rounded-xl bg-cream border border-stone-200 space-y-2">
+          <p class="text-sm font-bold text-slateink">${i + 1}. ${item.q}</p>
+          <div class="space-y-1.5">
+            ${item.opts.map((opt, idx) => `
+              <button type="button" onclick="pickEx4_2(${i}, ${idx})" class="w-full text-left px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border transition ${
+                ex4_2Sel[i] === idx ? 'bg-lavender-dark text-white border-lavender-dark' : 'bg-white text-slateink border-stone-300 hover:border-lavender-dark'
+              }">${opt}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx4_2(i, idx) {
+      ex4_2Sel[i] = idx;
+      renderEx4_2();
+    }
+    function checkEx4_2() {
+      let c = 0;
+      ex4_2Data.forEach((item, i) => {
+        const row = document.getElementById(`e42-row-${i}`);
+        if (ex4_2Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-4 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2';
+        } else {
+          row.className = 'p-4 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2';
+        }
+      });
+      updateScore('p4', 'e2', c);
+      setFeedback('ex4-2-fb', c, ex4_2Data.length);
+    }
+    function resetEx4_2() {
+      ex4_2Sel = {};
+      renderEx4_2();
+      updateScore('p4', 'e2', 0);
+      document.getElementById('ex4-2-fb').classList.add('hidden');
+    }
+
+    // 4.3 Cloze Text — Monkey Life
+    const ex4_3Answers = ['jungles', 'always', 'trees', 'jump', 'fruit', 'never'];
+    const ex4_3Opts = ['always', 'fruit', 'jump', 'jungles', 'never', 'trees'];
+    function makeClozeSelect(idx) {
+      return `<select id="e43-sel-${idx}" class="mx-1 px-2 py-0.5 rounded-lg border border-stone-300 bg-white text-sm font-bold text-lavender-dark">
+        <option value="">---</option>
+        ${ex4_3Opts.map(o => `<option value="${o}">${o}</option>`).join('')}
+      </select>`;
+    }
+    function renderEx4_3() {
+      document.getElementById('ex4-3-body').innerHTML = `
+        You can find rhesus monkeys in many countries. They often live in tropical ${makeClozeSelect(0)}, but some monkeys also live in busy cities.
+        They ${makeClozeSelect(1)} get up early in the morning to look for food.
+        In the forest, they climb tall ${makeClozeSelect(2)} and ${makeClozeSelect(3)} quickly from branch to branch.
+        They love eating sweet ${makeClozeSelect(4)} and leaves.
+        Rhesus monkeys are very active and they are ${makeClozeSelect(5)} bored!
+      `;
+    }
+    function checkEx4_3() {
+      let c = 0;
+      ex4_3Answers.forEach((ans, i) => {
+        const sel = document.getElementById(`e43-sel-${i}`);
+        if (sel.value === ans) {
+          c++;
+          sel.className = 'mx-1 px-2 py-0.5 rounded-lg border-2 border-emerald-500 bg-emerald-50 text-sm font-bold text-emerald-700';
+        } else {
+          sel.className = 'mx-1 px-2 py-0.5 rounded-lg border-2 border-rose-400 bg-rose-50 text-sm font-bold text-rose-700';
+        }
+      });
+      updateScore('p4', 'e3', c);
+      setFeedback('ex4-3-fb', c, ex4_3Answers.length);
+    }
+    function resetEx4_3() {
+      renderEx4_3();
+      updateScore('p4', 'e3', 0);
+      document.getElementById('ex4-3-fb').classList.add('hidden');
+    }
+
+    // 4.4 Match the Animal to the Fact
+    const ex4_4Data = [
+      { fact: 'They are the only mammals that can truly fly.', answer: 'Bats' },
+      { fact: 'They breathe underwater with special organs called gills.', answer: 'Fish' },
+      { fact: 'They have no legs and slither on their bellies to get around.', answer: 'Snakes' },
+      { fact: 'They can store fat in their humps to survive in harsh environments.', answer: 'Camels' },
+      { fact: 'They are known for their impressive climbing skills and head-butting contests.', answer: 'Goats' },
+      { fact: 'They have powerful jaws, leathery skin, and cool down by opening their mouths wide.', answer: 'Crocodiles' },
+    ];
+    const ex4_4Opts = ['Bats', 'Camels', 'Crocodiles', 'Fish', 'Goats', 'Snakes'];
+    function renderEx4_4() {
+      document.getElementById('ex4-4-list').innerHTML = ex4_4Data.map((item, i) => `
+        <div id="e44-row-${i}" class="p-3 rounded-xl bg-cream border border-stone-200 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <span class="text-sm font-medium text-slateink">${i + 1}. ${item.fact}</span>
+          <select id="e44-sel-${i}" class="px-3 py-1.5 rounded-lg border border-stone-300 bg-white text-sm font-bold text-slateink">
+            <option value="">-- Animal --</option>
+            ${ex4_4Opts.map(o => `<option value="${o}">${o}</option>`).join('')}
+          </select>
+        </div>
+      `).join('');
+    }
+    function checkEx4_4() {
+      let c = 0;
+      ex4_4Data.forEach((item, i) => {
+        const val = document.getElementById(`e44-sel-${i}`).value;
+        const row = document.getElementById(`e44-row-${i}`);
+        if (val === item.answer) {
+          c++;
+          row.className = 'p-3 rounded-xl bg-emerald-50 border-2 border-emerald-500 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        } else {
+          row.className = 'p-3 rounded-xl bg-rose-50 border-2 border-rose-400 flex flex-col sm:flex-row sm:items-center justify-between gap-2';
+        }
+      });
+      updateScore('p4', 'e4', c);
+      setFeedback('ex4-4-fb', c, ex4_4Data.length);
+    }
+    function resetEx4_4() {
+      renderEx4_4();
+      updateScore('p4', 'e4', 0);
+      document.getElementById('ex4-4-fb').classList.add('hidden');
+    }
+
+    // 4.5 Grammar Detective in the Text
+    const ex4_5Data = [
+      { q: 'Which adverb of frequency in Paragraph 1 means around 25%?', opts: ['always', 'rarely', 'usually'], answer: 1 },
+      { q: 'Why does Paragraph 1 say "an armadillo" instead of "a armadillo"?', opts: ['Because armadillo is plural', 'Because armadillo starts with a vowel sound', 'Because there is only one armadillo in the world'], answer: 1 },
+      { q: 'Which of these words is a habitat mentioned in Paragraph 3?', opts: ['swamps', 'desert', 'jungle'], answer: 0 },
+      { q: 'Which Present Simple 3rd-person verb is used for Maddy in Paragraph 1?', opts: ['swim', 'digs', 'sleep'], answer: 1 },
+    ];
+    let ex4_5Sel = {};
+    function renderEx4_5() {
+      document.getElementById('ex4-5-list').innerHTML = ex4_5Data.map((item, i) => `
+        <div id="e45-row-${i}" class="p-4 rounded-xl bg-cream border border-stone-200 space-y-2">
+          <p class="text-sm font-bold text-slateink">${i + 1}. ${item.q}</p>
+          <div class="space-y-1.5">
+            ${item.opts.map((opt, idx) => `
+              <button type="button" onclick="pickEx4_5(${i}, ${idx})" class="w-full text-left px-3 py-1.5 rounded-lg text-xs sm:text-sm font-medium border transition ${
+                ex4_5Sel[i] === idx ? 'bg-lavender-dark text-white border-lavender-dark' : 'bg-white text-slateink border-stone-300 hover:border-lavender-dark'
+              }">${opt}</button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+    function pickEx4_5(i, idx) {
+      ex4_5Sel[i] = idx;
+      renderEx4_5();
+    }
+    function checkEx4_5() {
+      let c = 0;
+      ex4_5Data.forEach((item, i) => {
+        const row = document.getElementById(`e45-row-${i}`);
+        if (ex4_5Sel[i] === item.answer) {
+          c++;
+          row.className = 'p-4 rounded-xl bg-emerald-50 border-2 border-emerald-500 space-y-2';
+        } else {
+          row.className = 'p-4 rounded-xl bg-rose-50 border-2 border-rose-400 space-y-2';
+        }
+      });
+      updateScore('p4', 'e5', c);
+      setFeedback('ex4-5-fb', c, ex4_5Data.length);
+    }
+    function resetEx4_5() {
+      ex4_5Sel = {};
+      renderEx4_5();
+      updateScore('p4', 'e5', 0);
+      document.getElementById('ex4-5-fb').classList.add('hidden');
+    }
+
+    // ==========================================
+    // PAGE 5: SPEAKING & WRAP-UP
+    // ==========================================
+    // 5.1 Compare & Contrast
+    const compareData = [
+      {
+        title: 'Desert vs. Forest',
+        helpers: ['very hot and dry', 'cool and full of trees', 'camels and coyotes', 'moose and owls', 'little water'],
+        starters: [
+          'A desert is different from a forest because...',
+          'In a desert, you can find..., while in a forest you can find...',
+          'The climate in a desert is..., while in a forest it is...'
+        ]
+      },
+      {
+        title: 'Armadillo vs. Frog',
+        helpers: ['a hard shell', 'smooth green skin', 'both eat insects', 'can swim in water', 'digs underground', 'jumps high'],
+        starters: [
+          'An armadillo and a frog are similar because...',
+          'They are different because an armadillo has..., while a frog has...',
+          'An armadillo usually..., while a frog...'
+        ]
+      }
+    ];
+    function selectCompareTab(idx) {
+      for (let i = 0; i < 2; i++) {
+        const btn = document.getElementById(`cmp-tab-${i}`);
+        btn.className = i === idx
+          ? 'cmp-tab px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition bg-sage-dark text-white border-sage-dark'
+          : 'cmp-tab px-4 py-1.5 rounded-xl text-xs sm:text-sm font-bold border transition bg-white text-stone-600 border-stone-200 hover:bg-stone-50';
+      }
+      const d = compareData[idx];
+      document.getElementById('cmp-content').innerHTML = `
+        <div class="flex flex-wrap gap-1.5 mb-2">
+          <span class="text-xs font-bold text-stone-400 self-center mr-1">Phrase helpers:</span>
+          ${d.helpers.map(h => `<span class="px-2.5 py-1 rounded-lg bg-sage-soft text-sage-dark text-xs font-bold border border-sage-light">${h}</span>`).join('')}
+        </div>
+        <div class="space-y-2.5">
+          ${d.starters.map((s, i) => `
+            <div class="p-3 rounded-xl bg-cream border border-stone-200 space-y-1.5">
+              <p class="text-sm font-bold text-slateink">${i + 1}. ${s}</p>
+              <input type="text" placeholder="Optional notes for speaking..." class="w-full px-3 py-1.5 rounded-lg border border-stone-300 bg-white text-sm text-slateink focus:outline-none focus:border-sage-dark" />
+            </div>
+          `).join('')}
+        </div>
+      `;
+    }
+
+    // 5.2 Where Do They Live? Randomizer
+    const whereAnimals = [
+      { sg: 'bat', pl: 'bats' },
+      { sg: 'camel', pl: 'camels' },
+      { sg: 'snake', pl: 'snakes' },
+      { sg: 'crocodile', pl: 'crocodiles' },
+      { sg: 'goat', pl: 'goats' },
+      { sg: 'bull', pl: 'bulls' },
+      { sg: 'moose', pl: 'moose' },
+      { sg: 'owl', pl: 'owls' },
+      { sg: 'dolphin', pl: 'dolphins' },
+      { sg: 'penguin', pl: 'penguins' },
+    ];
+    let whereIdx = 0;
+    function nextWhereAnimal() {
+      whereIdx = (whereIdx + 1) % whereAnimals.length;
+      document.getElementById('where-idx').textContent = whereIdx + 1;
+      document.getElementById('where-animal').textContent = whereAnimals[whereIdx].sg;
+      document.getElementById('where-animal-inline').textContent = whereAnimals[whereIdx].pl;
+    }
+
+    // 5.3 Mystery Animal
+    const mysteryAnimals = [
+      'armadillo', 'hedgehog', 'squirrel', 'cheetah', 'octopus', 'coyote',
+      'ostrich', 'reindeer', 'moose', 'owl', 'camel', 'goat', 'penguin', 'dolphin', 'kangaroo', 'rhino'
+    ];
+    let currentMystery = '';
+    let mysteryHidden = false;
+    function drawMysteryCard() {
+      currentMystery = mysteryAnimals[Math.floor(Math.random() * mysteryAnimals.length)];
+      mysteryHidden = false;
+      updateMysteryDisplay();
+    }
+    function toggleMysteryName() {
+      if (!currentMystery) return;
+      mysteryHidden = !mysteryHidden;
+      updateMysteryDisplay();
+    }
+    function updateMysteryDisplay() {
+      document.getElementById('mystery-word').textContent = mysteryHidden ? '[ Hidden — Guess the Animal ]' : currentMystery;
+      document.getElementById('mystery-toggle-btn').textContent = mysteryHidden ? 'Reveal Name' : 'Hide Name';
+    }
+
+    // 5.4 Summary Banner
+    function showSummaryBanner() {
+      const p1 = Object.values(scores.p1).reduce((a, b) => a + b, 0);
+      const p2 = Object.values(scores.p2).reduce((a, b) => a + b, 0);
+      const p3 = Object.values(scores.p3).reduce((a, b) => a + b, 0);
+      const p4 = Object.values(scores.p4).reduce((a, b) => a + b, 0);
+      const total = p1 + p2 + p3 + p4;
+      const pct = Math.round((total / 154) * 100);
+
+      document.getElementById('sum-p1').textContent = `${p1} / 41`;
+      document.getElementById('sum-p2').textContent = `${p2} / 42`;
+      document.getElementById('sum-p3').textContent = `${p3} / 44`;
+      document.getElementById('sum-p4').textContent = `${p4} / 27`;
+      document.getElementById('sum-total').textContent = total;
+      document.getElementById('sum-pct').textContent = pct;
+
+      const banner = document.getElementById('summary-banner');
+      banner.classList.remove('hidden');
+      banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    // ==========================================
+    // INIT ALL EXERCISES ON LOAD
+    // ==========================================
+    window.addEventListener('DOMContentLoaded', () => {
+      switchPage(1);
+      // Page 1
+      renderEx1_1();
+      renderEx1_2();
+      renderEx1_3();
+      renderEx1_4();
+      renderEx1_5();
+      // Page 2
+      renderEx2_1();
+      renderEx2_2();
+      renderEx2_3();
+      renderEx2_4();
+      renderEx2_5();
+      // Page 3
+      switchGrammarRef(1);
+      renderEx3_1();
+      initEx3_2();
+      renderEx3_3();
+      renderEx3_4();
+      renderEx3_5();
+      renderEx3_6();
+      // Page 4
+      renderEx4_1();
+      renderEx4_2();
+      renderEx4_3();
+      renderEx4_4();
+      renderEx4_5();
+      // Page 5
+      selectCompareTab(0);
+    });
+  </script>
+</body>
+</html>
